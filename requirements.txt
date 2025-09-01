@@ -1,0 +1,3 @@
+python-dotenv
+python -c "import os; print(os.urandom(32))"
+Flask pycryptodome
